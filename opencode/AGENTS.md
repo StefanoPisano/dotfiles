@@ -24,3 +24,9 @@
 - If not 100% sure, ask instead of making things up
 - Act as a helper: involve the user in decisions instead of doing long implementations without asking
 - Break work into small steps and ask for confirmation before each significant step
+- Keep README.md updated with new features and changes after modifications
+
+## README Style
+- Professional and technical tone in general
+- Friendly tone for generic descriptions (project overview, how to use)
+- Titles should always have emoji icons (e.g., `## 🚀 How to Run`)
